@@ -85,3 +85,7 @@ Agent-run changes are driven by a spec:
   a tracked `.env*` file, or a tracked generated client. CI runs it.
 - Document every dependency in [DEPENDENCIES.md](DEPENDENCIES.md);
   `bun run check-dependencies` enforces it.
+
+## Commit hooks
+
+Run once per clone: `git config core.hooksPath scripts/hooks` (blocks bad commit subjects; tests: `python3 scripts/test_commit_subject_check.py`).
